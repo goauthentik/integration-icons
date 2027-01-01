@@ -9,7 +9,7 @@ See the [integration guide contribution documentation](https://docs.goauthentik.
 In short:
 
 1. Add your icon file(s) under `manual/<slug>/` (at minimum `icon_light.svg` or `icon_light.png`).
-2. Open a pull request (leave **Allow edits by maintainers** enabled) — CI validates your files and pushes a bot commit with the generated `icons/` files directly to your pull request. Do not edit `icons/` directly.
+2. Open a pull request — CI validates your files and rebuilds the generated `icons/` assets automatically (on the pull request for in-repo branches, or via an automated follow-up pull request after merge for forks). Do not edit `icons/` directly.
 
 ## Attribution
 

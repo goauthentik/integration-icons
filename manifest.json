@@ -2112,6 +2112,19 @@
     "issues": ""
   },
   {
+    "slug": "npmpro",
+    "source": "manual",
+    "icon_light": "npmpro/icon_light.svg",
+    "icon_dark": "npmpro/icon_dark.svg",
+    "logo_light": "npmpro/logo_light.svg",
+    "logo_dark": "npmpro/logo_dark.svg",
+    "variants": [
+      "icon_light",
+      "icon_dark"
+    ],
+    "issues": ""
+  },
+  {
     "slug": "nutanix-pc",
     "source": "dashboard-icons",
     "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/nutanix.svg",
